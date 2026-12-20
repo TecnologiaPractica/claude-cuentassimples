@@ -1,0 +1,16 @@
+{
+  "name": "cuentassimples-plugins",
+  "owner": {
+    "name": "CuentaSSimples"
+  },
+  "plugins": [
+    {
+      "name": "cuentassimples",
+      "source": "./",
+      "description": "Organiza gastos y pagos pendientes con CuentaSSimples."
+    }
+  ],
+  "metadata": {
+    "description": "Plugins de CuentaSSimples para Claude Code."
+  }
+}
