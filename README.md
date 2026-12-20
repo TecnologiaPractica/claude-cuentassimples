@@ -17,11 +17,11 @@ Usá `/cuentassimples:cuentassimples` o pedile a Claude que te ayude con tus gas
 Este repositorio también contiene un marketplace. Una vez publicado en un repositorio Git accesible, agregalo con su URL o `OWNER/REPO` y luego instalá el plugin:
 
 ```sh
-claude plugin marketplace add matiasgm/claude-cuentassimples
+claude plugin marketplace add TecnologiaPractica/claude-cuentassimples
 claude plugin install cuentassimples@cuentassimples-plugins
 ```
 
-Para probarlo desde una copia local, reemplazá `matiasgm/claude-cuentassimples` por la ruta a este directorio. Reiniciá Claude Code después de instalarlo.
+Para probarlo desde una copia local, reemplazá `TecnologiaPractica/claude-cuentassimples` por la ruta a este directorio. Reiniciá Claude Code después de instalarlo.
 
 ## Autorización y compatibilidad
 
