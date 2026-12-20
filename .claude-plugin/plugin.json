@@ -7,5 +7,10 @@
   },
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://cuentassimples.tecnologiapractica.com.ar/privacidad",
-  "license": "GPL-3.0-only"
+  "license": "GPL-3.0-only",
+  "supportUrl": "https://cuentassimples.tecnologiapractica.com.ar/contacto",
+  "homepage": "https://cuentassimples.tecnologiapractica.com.ar/",
+  "repository": "https://github.com/TecnologiaPractica/claude-cuentassimples",
+  "documentationUrl": "https://cuentassimples.tecnologiapractica.com.ar/mcp-connect",
+  "termsOfServiceUrl": "https://cuentassimples.tecnologiapractica.com.ar/terminos"
 }
