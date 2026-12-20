@@ -40,3 +40,7 @@ claude plugin validate .
 ```
 
 No agregues cuentas de prueba, tokens, claves, archivos de entorno ni detalles internos al repositorio.
+
+## Licencia
+
+Este plugin se distribuye bajo [GNU GPL 3.0](LICENSE), únicamente la versión 3.
