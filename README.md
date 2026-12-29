@@ -4,6 +4,12 @@ Organizá gastos personales y compartidos, consultá pagos y registrá facturas 
 
 Podés pedirle a Claude que te ayude a revisar tus gastos, crear grupos o registrar pagos. Si tenés el correo conectado, también puede ofrecerte organizar facturas y comprobantes recibidos.
 
+## Medios de pago
+
+Para gastos comunes se omite el medio de pago. Podés usar un medio guardado para una tarjeta de crédito o un débito automático recurrente. CuentaSSimples puede registrar el pago al vencimiento de la tarjeta o en la fecha programada para el gasto.
+
+El plugin consulta los medios al empezar a usarlos, cuando no reconoce el que mencionás o para refrescar una lista reutilizada como máximo una vez por semana. Creá y eliminá medios desde la app. El plugin puede corregir su día de vencimiento cuando confirmás el cambio.
+
 ## Privacidad y alcance
 
 La autorización se completa en la página segura de CuentaSSimples. No compartas el código temporal en el chat.

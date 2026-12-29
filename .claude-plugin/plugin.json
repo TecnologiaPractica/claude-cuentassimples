@@ -1,7 +1,7 @@
 {
   "name": "cuentassimples",
-  "version": "0.1.5",
-  "description": "Organiza gastos y pagos pendientes con CuentaSSimples.",
+  "version": "0.1.6",
+  "description": "Organizá gastos, pagos pendientes y débitos recurrentes con CuentaSSimples.",
   "author": {
     "name": "CuentaSSimples"
   },
