@@ -20,7 +20,7 @@ La autorización se completa en la página segura de CuentaSSimples. No comparta
 
 La compatibilidad de inicio de sesión con Claude Code todavía requiere verificarse. Los gastos existentes de Sin grupo (No group) y los ahorros permanecen locales. Los gastos pagados nuevos se pueden registrar mediante el conector para importarlos cuando una versión compatible de la app sincroniza. Al registrar gastos o pendientes, Claude elige una categoría o subcategoría del catálogo de la app.
 
-[Política de privacidad](https://cuentassimples.tecnologiapractica.com.ar/privacidad)
+[Política de privacidad](https://www.cuentassimples.com.ar/privacidad)
 
 ## Licencia
 

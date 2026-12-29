@@ -1,16 +1,16 @@
 {
   "name": "cuentassimples",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Organizá gastos, pagos pendientes y débitos recurrentes con CuentaSSimples.",
   "author": {
     "name": "CuentaSSimples"
   },
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://cuentassimples.tecnologiapractica.com.ar/privacidad",
+  "privacyPolicyUrl": "https://www.cuentassimples.com.ar/privacidad",
   "license": "GPL-3.0-only",
-  "supportUrl": "https://cuentassimples.tecnologiapractica.com.ar/contacto",
-  "homepage": "https://cuentassimples.tecnologiapractica.com.ar/",
+  "supportUrl": "https://www.cuentassimples.com.ar/contacto",
+  "homepage": "https://www.cuentassimples.com.ar/",
   "repository": "https://github.com/TecnologiaPractica/claude-cuentassimples",
-  "documentationUrl": "https://cuentassimples.tecnologiapractica.com.ar/mcp-connect",
-  "termsOfServiceUrl": "https://cuentassimples.tecnologiapractica.com.ar/terminos"
+  "documentationUrl": "https://www.cuentassimples.com.ar/mcp-connect",
+  "termsOfServiceUrl": "https://www.cuentassimples.com.ar/terminos"
 }

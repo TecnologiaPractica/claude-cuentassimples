@@ -2,7 +2,7 @@
   "mcpServers": {
     "cuentassimples": {
       "type": "http",
-      "url": "https://cuentassimples.tecnologiapractica.com.ar/api/mcp"
+      "url": "https://www.cuentassimples.com.ar/api/mcp"
     }
   }
 }
