@@ -4,6 +4,10 @@ Organizá gastos personales y compartidos, consultá pagos y registrá facturas 
 
 Podés pedirle a Claude que te ayude a revisar tus gastos, crear grupos o registrar pagos. Si tenés el correo conectado, también puede ofrecerte organizar facturas y comprobantes recibidos.
 
+## Grupos e invitaciones
+
+Creá un grupo para repartir los gastos de un viaje, una reunión u otro evento puntual, o para administrar gastos a largo plazo. Al crearlo, podés compartir el enlace de invitación con quienes se van a sumar. El objetivo queda fijo y las vistas se pueden cambiar desde la app.
+
 ## Medios de pago
 
 Para gastos comunes se omite el medio de pago. Podés usar un medio guardado para una tarjeta de crédito o un débito automático recurrente. CuentaSSimples puede registrar el pago al vencimiento de la tarjeta o en la fecha programada para el gasto. Con un medio guardado, el usuario conectado asume el 100% y el gasto no se puede dividir. Los demás miembros del grupo no lo ven mientras está pendiente.
