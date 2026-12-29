@@ -6,7 +6,7 @@ Podés pedirle a Claude que te ayude a revisar tus gastos, crear grupos o regist
 
 ## Medios de pago
 
-Para gastos comunes se omite el medio de pago. Podés usar un medio guardado para una tarjeta de crédito o un débito automático recurrente. CuentaSSimples puede registrar el pago al vencimiento de la tarjeta o en la fecha programada para el gasto.
+Para gastos comunes se omite el medio de pago. Podés usar un medio guardado para una tarjeta de crédito o un débito automático recurrente. CuentaSSimples puede registrar el pago al vencimiento de la tarjeta o en la fecha programada para el gasto. Con un medio guardado, el usuario conectado asume el 100% y el gasto no se puede dividir. Los demás miembros del grupo no lo ven mientras está pendiente.
 
 El plugin consulta los medios al empezar a usarlos, cuando no reconoce el que mencionás o para refrescar una lista reutilizada como máximo una vez por semana. Creá y eliminá medios desde la app. El plugin puede corregir su día de vencimiento cuando confirmás el cambio.
 
